@@ -12,5 +12,5 @@ Welcome to the todo-list wiki!
 1. numbered
 1. list
 
-[If this still exists...][Yahoo.com]
+[email](https://mail.google.com)
 
